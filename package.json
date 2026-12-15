@@ -1,0 +1,27 @@
+{
+  "name": "full-backend-zero",
+  "version": "1.0.0",
+  "description": "self study backend from zero",
+  "keywords": [
+    "nodejs",
+    "react"
+  ],
+  "homepage": "https://github.com/tranviet-tv/selfstudy-NodeJS-Express#readme",
+  "bugs": {
+    "url": "https://github.com/tranviet-tv/selfstudy-NodeJS-Express/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tranviet-tv/selfstudy-NodeJS-Express.git"
+  },
+  "license": "ISC",
+  "author": "TranViet-TV",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
