@@ -17,9 +17,10 @@
   "license": "ISC",
   "author": "TranViet-TV",
   "type": "commonjs",
-  "main": "app.js",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev" : "node --watch server.js"
   },
   "dependencies": {
     "express": "^5.3.0"
