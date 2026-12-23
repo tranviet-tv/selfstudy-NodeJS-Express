@@ -1,7 +1,11 @@
 const express = require('express');
 const path = require('path');
+require('dotenv').config();
 const app = express();
-const port = 8081;
+const port = process.env.PORT || 8081;
+
+// check log env 
+console.log(process.env);
 
 //config template engine ejs
 app.set('view engine', 'ejs');
