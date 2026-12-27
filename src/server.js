@@ -1,20 +1,17 @@
+require('dotenv').config();
 const express = require('express');
 const path = require('path');
-require('dotenv').config();
+const configViewEngine = require('./config/viewEngine');
 
 // create express app
 const app = express();
-const port = process.env.PORT || 8081;
+const port = process.env.PORT || 8888;
 
 // check log env 
 // console.log(process.env);
 
 //config template engine ejs
-app.set('view engine', 'ejs');
-app.set('views', path.join(__dirname, 'views'));
-
-//config static folder
-app.use(express.static(path.join(__dirname, 'public')));
+configViewEngine(app);
 
 app.get('/', (req, res) => {
   res.send('Hello World! From server.js');
