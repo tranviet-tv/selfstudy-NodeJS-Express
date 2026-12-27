@@ -1,12 +1,9 @@
 const express = require('express');
 const router = express.Router();
+const { getHomePage, getSamplePage, getCheckABC } = require('../controllers/homeController')
 
-router.get('/', (req, res) => {
-  res.send('Hello World! From server.js');
-});
-
-router.get('/sample',(req, res) => {
-  res.render('sample.ejs')
-});
+router.get('/', getHomePage);
+router.get('/sample', getSamplePage);
+router.get('/abc', getCheckABC);
 
 module.exports = router;
